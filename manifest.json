@@ -1,0 +1,29 @@
+{
+    "short_name": "BioEssência",
+    "name": "BioEssência | Catálogo de Produtos Naturais",
+    "description": "Catálogo digital de saboaria artesanal e produtos naturais.",
+    "icons": [
+        {
+            "src": "img/icon-192.png",
+            "type": "image/png",
+            "sizes": "192x192",
+            "purpose": "any maskable"
+        },
+        {
+            "src": "img/icon-512.png",
+            "type": "image/png",
+            "sizes": "512x512",
+            "purpose": "any"
+        }
+    ],
+    "start_url": "index.html",
+    "display": "standalone",
+    "display_override": [
+        "window-controls-overlay"
+    ],
+    "background_color": "#fdfcf9",
+    "theme_color": "#1b4d3e",
+    "orientation": "portrait",
+    "scope": "/",
+    "lang": "pt-BR"
+}

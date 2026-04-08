@@ -1,0 +1,105 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #f4f6f5;
+}
+
+/* TOPO */
+.topo {
+    background: #ffffff;
+    padding: 15px 30px;
+    box-shadow: 0 2px 10px rgba(0, 0, 0, 0.08);
+}
+
+.logo-area {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    flex-wrap: wrap;
+}
+
+.logo-area img {
+    width: 300px;
+}
+
+.logo-area h1 {
+    font-family: 'Pacifico', cursive;
+    font-size: 60px;
+    color: #2e7d32;
+}
+
+.subtitulo {
+    font-family: 'Pacifico', cursive;
+    font-size: 30px;
+    color: #4caf50;
+}
+
+/* CATÁLOGO */
+.catalogo {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+    gap: 30px;
+    padding: 40px;
+}
+
+/* PRODUTO */
+.produto {
+    background: #fff;
+    border-radius: 15px;
+    padding: 15px;
+    text-align: center;
+    transition: 0.3s;
+    box-shadow: 0 4px 15px rgba(0, 0, 0, 0.05);
+}
+
+.produto:hover {
+    transform: translateY(-5px);
+}
+
+.produto img {
+    width: 100%;
+    border-radius: 10px;
+}
+
+.produto h2 {
+    margin: 10px 0;
+    font-size: 18px;
+    color: #333;
+}
+
+.produto p {
+    font-size: 14px;
+    color: #666;
+}
+
+.preco {
+    display: block;
+    margin-top: 8px;
+    font-weight: bold;
+    color: #2e7d32;
+    font-size: 18px;
+}
+
+/* BOTÃO WHATSAPP */
+.btn-whatsapp {
+    display: block;
+    width: 100%;
+    margin-top: 12px;
+    padding: 10px;
+    background: #25D366;
+    color: #fff;
+    border: none;
+    border-radius: 8px;
+    cursor: pointer;
+    font-weight: bold;
+    transition: 0.3s;
+}
+
+.btn-whatsapp:hover {
+    background: #1ebe5d;
+}
